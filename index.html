@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>David Plazas Morales · Desarrollador backend</title>
-<meta name="description" content="David Plazas Morales, Técnico en Programación de Software (SENA). Desarrollo backend con PHP y MySQL, diseño de bases de datos y desarrollo asistido por IA. Neiva, Colombia.">
+<title>David Plazas Morales · Programador de software</title>
+<meta name="description" content="David Plazas Morales, Programador de software, Técnico en Programación de Software (SENA). Backend con PHP y MySQL, diseño de bases de datos y programación asistida por IA. Neiva, Colombia.">
 <meta name="author" content="David Plazas Morales">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -186,7 +186,10 @@ section{position:relative;padding:100px 0}
 .course>span{font:400 12.5px var(--mono);color:var(--ink3);white-space:nowrap}
 .course a{font:500 12px var(--mono);color:var(--gold);text-decoration:none;border:1px solid var(--line);padding:2px 8px;border-radius:2px;white-space:nowrap;transition:.2s}
 .course a:hover{border-color:var(--gold);box-shadow:0 0 12px var(--glow)}
-.course .na{font:400 12px var(--mono);color:var(--ink3);opacity:.6}
+.course .lk{display:flex;gap:6px;justify-content:flex-end}
+.tl .doc{margin-top:10px}
+.tl .doc a{font:500 12px var(--mono);color:var(--gold);text-decoration:none;border:1px solid var(--line);padding:2px 8px;border-radius:2px;transition:.2s}
+.tl .doc a:hover{border-color:var(--gold);box-shadow:0 0 12px var(--glow)}
 
 /* contacto */
 .letter{max-width:780px;margin:0 auto;padding:56px 56px 40px;text-align:center}
@@ -226,9 +229,9 @@ footer p{margin:4px 0}
   .crafts{grid-template-columns:1fr}
   .tl li{grid-template-columns:1fr;gap:4px}
   .courses{padding:4px 16px}
-  .course{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px}
-  .course>span:not(.na){grid-column:1;white-space:normal}
-  .course a,.course .na{grid-column:2;grid-row:1/3;align-self:center}
+  .course{grid-template-columns:minmax(0,1fr);gap:4px}
+  .course>span{grid-column:1;white-space:normal}
+  .course .lk{grid-column:1;justify-content:flex-start;margin-top:4px}
   .letter{padding:40px 22px 30px}
   .wrap{padding:0 20px}
   .kicker{font-size:11px;display:flex;flex-wrap:wrap;gap:4px 8px}
@@ -262,12 +265,12 @@ footer p{margin:4px 0}
 <section class="hero">
   <div class="wrap">
     <div>
-      <p class="kicker">// <span lang="es">backend · bases de datos · desarrollo con IA</span><span lang="en">backend · databases · AI-assisted development</span> <b>· Neiva, CO</b></p>
+      <p class="kicker">// <span lang="es">backend · bases de datos · programación con IA</span><span lang="en">backend · databases · AI-assisted programming</span> <b>· Neiva, CO</b></p>
       <h1><span class="g">David Plazas</span><br><em>Morales</em></h1>
-      <p class="role"><span class="p">&gt;</span> <span id="typed"><span lang="es">Desarrollador backend</span><span lang="en">Backend developer</span></span><span class="caret"></span></p>
+      <p class="role"><span class="p">&gt;</span> <span id="typed"><span lang="es">Programador de software</span><span lang="en">Software programmer</span></span><span class="caret"></span></p>
       <p class="lead">
-        <span lang="es">Técnico en Programación de Software del SENA. Diseño bases de datos y la lógica del backend en PHP y MySQL: modelo relacional, roles, permisos y seguridad. Uso la IA como herramienta de desarrollo: defino la arquitectura, doy las instrucciones y reviso que el código sea correcto y eficiente.</span>
-        <span lang="en">Software Programming Technician (SENA). I design databases and backend logic in PHP and MySQL: relational models, roles, permissions and security. I use AI as a development tool: I define the architecture, give the instructions and review that the code is correct and efficient.</span>
+        <span lang="es">Técnico en Programación de Software del SENA. Diseño bases de datos y la lógica del backend en PHP y MySQL: modelo relacional, roles, permisos y seguridad. Uso la IA como herramienta de programación: defino la arquitectura, doy las instrucciones y reviso que el código sea correcto y eficiente.</span>
+        <span lang="en">Software Programming Technician (SENA). I design databases and backend logic in PHP and MySQL: relational models, roles, permissions and security. I use AI as a programming tool: I define the architecture, give the instructions and review that the code is correct and efficient.</span>
       </p>
       <div class="btns">
         <a class="btn solid" href="#proyectos"><span lang="es">Ver proyectos</span><span lang="en">See projects</span></a>
@@ -357,7 +360,7 @@ footer p{margin:4px 0}
       <div>
         <p class="meta">// <span lang="es">práctica · proyecto formativo SENA · 2025</span><span lang="en">internship · SENA training project · 2025</span></p>
         <h3>POE<small><span lang="es">Plataforma de Organización Escolar</span><span lang="en">School Organization Platform</span></small></h3>
-        <p><span lang="es">Sistema web desarrollado como práctica del Técnico en Programación de Software (SENA) para la Institución Educativa Técnico Superior de Neiva. Digitaliza la información de estudiantes y egresados, que antes estaba en papel y hojas de cálculo, con acceso por roles para directivos y docentes. Se entregó desplegado en la nube, con manual de usuario y capacitación al cliente.</span><span lang="en">Web system built as the internship of the Software Programming Technician program (SENA) for the Técnico Superior school in Neiva. It digitizes student and alumni records that used to live on paper and spreadsheets, with role-based access for administrators and teachers. It was delivered deployed in the cloud, with a user manual and client training.</span></p>
+        <p><span lang="es">Sistema web construido como práctica del Técnico en Programación de Software (SENA) para la Institución Educativa Técnico Superior de Neiva. Digitaliza la información de estudiantes y egresados, que antes estaba en papel y hojas de cálculo, con acceso por roles para directivos y docentes. Se entregó desplegado en la nube, con manual de usuario y capacitación al cliente.</span><span lang="en">Web system built as the internship of the Software Programming Technician program (SENA) for the Técnico Superior school in Neiva. It digitizes student and alumni records that used to live on paper and spreadsheets, with role-based access for administrators and teachers. It was delivered deployed in the cloud, with a user manual and client training.</span></p>
         <ul class="pts">
           <li><span lang="es">Caracterización, ficha individual, observador del alumno y carpeta de documentos</span><span lang="en">Student profiles, individual records, behavior log and document folder</span></li>
           <li><span lang="es">Egresados con biografía, datos personales y fotografía</span><span lang="en">Alumni module with biography, personal data and photo</span></li>
@@ -370,10 +373,10 @@ footer p{margin:4px 0}
         <div class="ledger">
           <div><b data-count="15">15</b><span lang="es">tablas MySQL</span><span lang="en">MySQL tables</span></div>
           <div><b data-count="4">4</b><span lang="es">módulos</span><span lang="en">modules</span></div>
-          <div><b data-count="4">4</b><span lang="es">desarrolladores</span><span lang="en">developers</span></div>
+          <div><b data-count="4">4</b><span lang="es">integrantes</span><span lang="en">team members</span></div>
         </div>
         <div class="label"><small>stack</small><ul><li>PHP</li><li>MySQL</li><li>SQL</li><li>Bootstrap 5</li><li>HTML · CSS</li></ul></div>
-        <p class="mine"><b><span lang="es">MI PARTE</span><span lang="en">MY PART</span></b><span lang="es">Diseñé y programé la base de datos; con un compañero desarrollé el backend, cuya lógica diseñé; construí el sistema de roles y permisos, el registro de comportamientos y la seguridad, y diseñé el flujo de usuario de la interfaz.</span><span lang="en">I designed and built the database; with a teammate I developed the backend, whose logic I designed; I built the roles and permissions system, the behavior log and the security layer, and designed the user flow of the interface.</span></p>
+        <p class="mine"><b><span lang="es">MI PARTE</span><span lang="en">MY PART</span></b><span lang="es">Diseñé y programé la base de datos; con un compañero programé el backend, cuya lógica diseñé; construí el sistema de roles y permisos, el registro de comportamientos y la seguridad, y diseñé el flujo de usuario de la interfaz.</span><span lang="en">I designed and built the database; with a teammate I programmed the backend, whose logic I designed; I built the roles and permissions system, the behavior log and the security layer, and designed the user flow of the interface.</span></p>
         <p class="mine"><b>SCRUM MASTER</b><span lang="es">Rol asignado en el proyecto formativo: organicé al equipo, fui el enlace con el cliente para levantar requisitos y lo capacité en el uso del sistema.</span><span lang="en">Role assigned within the training project: I organized the team, was the point of contact with the client to gather requirements and trained them to use the system.</span></p>
         <p class="copy">© 2025 Institución Educativa Técnico Superior de Neiva. <span lang="es">Todos los derechos reservados.</span><span lang="en">All rights reserved.</span></p>
       </div>
@@ -393,7 +396,7 @@ footer p{margin:4px 0}
       </div>
       <div>
         <div class="label"><small>stack</small><ul><li>Laravel 12</li><li>PHP</li><li>MySQL</li><li>Tailwind</li><li>Alpine.js</li></ul></div>
-        <p class="mine"><b><span lang="es">CÓMO SE HIZO</span><span lang="en">HOW IT WAS BUILT</span></b><span lang="es">Desarrollo individual asistido por IA: definí los requisitos, el modelo de datos, los roles y la lógica; la IA generó el código bajo mis instrucciones y yo lo revisé y ajusté.</span><span lang="en">Solo development, AI-assisted: I defined the requirements, data model, roles and logic; the AI generated the code under my instructions and I reviewed and adjusted it.</span></p>
+        <p class="mine"><b><span lang="es">CÓMO SE HIZO</span><span lang="en">HOW IT WAS BUILT</span></b><span lang="es">Proyecto individual, programado con asistencia de IA: definí los requisitos, el modelo de datos, los roles y la lógica; la IA generó el código bajo mis instrucciones y yo lo revisé y ajusté.</span><span lang="en">Solo project, AI-assisted programming: I defined the requirements, data model, roles and logic; the AI generated the code under my instructions and I reviewed and adjusted it.</span></p>
         <p class="mine"><b><span lang="es">ESTADO</span><span lang="en">STATUS</span></b><span lang="es">Estuvo desplegado en producción; hoy está fuera de línea por costos de servidor.</span><span lang="en">It was deployed in production; it is currently offline due to hosting costs.</span></p>
       </div>
     </article>
@@ -423,7 +426,7 @@ footer p{margin:4px 0}
         <li>JavaScript <span class="lv"><span lang="es">básico</span><span lang="en">basic</span></span></li>
         <li><span lang="es">Flujos de usuario</span><span lang="en">User flows</span> <span class="lv s"><span lang="es">sólido</span><span lang="en">solid</span></span></li>
       </ul></div>
-      <div class="craft card"><h3><span lang="es">desarrollo con IA</span><span lang="en">AI-assisted dev</span></h3><ul>
+      <div class="craft card"><h3><span lang="es">programación con IA</span><span lang="en">AI-assisted programming</span></h3><ul>
         <li><span lang="es">Arquitectura y especificación</span><span lang="en">Architecture & specs</span></li>
         <li><span lang="es">Generación de código guiada</span><span lang="en">Guided code generation</span></li>
         <li><span lang="es">Revisión y optimización</span><span lang="en">Review & optimization</span></li>
@@ -448,9 +451,9 @@ footer p{margin:4px 0}
       <h2><span lang="es">Trayectoria</span><span lang="en">Path</span></h2>
     </div>
     <ol class="tl">
-      <li class="rv"><span class="when"><span lang="es">oct 2025</span><span lang="en">Oct 2025</span></span><div><h3><span lang="es">Técnico en Programación de Software</span><span lang="en">Software Programming Technician</span></h3><p><span lang="es">SENA, Neiva · Programa 233104: 2.304 horas (1.440 lectivas y 864 de etapa productiva), en articulación con la media técnica.</span><span lang="en">SENA, Neiva · Program 233104: 2,304 hours (1,440 coursework and 864 practical stage), taken alongside technical high school.</span></p></div></li>
-      <li class="rv"><span class="when"><span lang="es">abr – nov 2025</span><span lang="en">Apr – Nov 2025</span></span><div><h3><span lang="es">Programador de software · práctica</span><span lang="en">Software developer · internship</span></h3><p><span lang="es">I.E. Técnico Superior de Neiva · Etapa productiva del programa SENA. Desarrollo de POE: base de datos, backend, roles y seguridad. Scrum Master del equipo.</span><span lang="en">Técnico Superior school, Neiva · Practical stage of the SENA program. Built POE: database, backend, roles and security. Team Scrum Master.</span></p></div></li>
-      <li class="rv"><span class="when">2025</span><div><h3><span lang="es">Bachiller Técnico</span><span lang="en">Technical High School Diploma</span></h3><p><span lang="es">I.E. Técnico Superior de Neiva · Media técnica articulada con el SENA.</span><span lang="en">Técnico Superior school, Neiva · Technical high school in partnership with SENA.</span></p></div></li>
+      <li class="rv"><span class="when"><span lang="es">dic 2025</span><span lang="en">Dec 2025</span></span><div><h3><span lang="es">Bachiller Técnico · Desarrollo de Software</span><span lang="en">Technical High School Diploma · Software Development</span></h3><p><span lang="es">I.E. Técnico Superior de Neiva · Media técnica, especialidad Desarrollo de Software, articulada con el SENA.</span><span lang="en">Técnico Superior school, Neiva · Technical high school, Software Development specialty, in partnership with SENA.</span></p><p class="doc"><a href="certificados/acta-grado-bachiller-tecnico.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></p></div></li>
+      <li class="rv"><span class="when"><span lang="es">oct 2025</span><span lang="en">Oct 2025</span></span><div><h3><span lang="es">Técnico en Programación de Software</span><span lang="en">Software Programming Technician</span></h3><p><span lang="es">SENA, Neiva · Programa 233104: 2.304 horas (1.440 lectivas y 864 de etapa productiva), en articulación con la media técnica.</span><span lang="en">SENA, Neiva · Program 233104: 2,304 hours (1,440 coursework and 864 practical stage), taken alongside technical high school.</span></p><p class="doc"><a href="certificados/sena-tecnico-programacion-software.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></p></div></li>
+      <li class="rv"><span class="when"><span lang="es">abr – nov 2025</span><span lang="en">Apr – Nov 2025</span></span><div><h3><span lang="es">Programador de software · práctica</span><span lang="en">Software programmer · internship</span></h3><p><span lang="es">I.E. Técnico Superior de Neiva · Etapa productiva del programa SENA. Proyecto POE: base de datos, backend, roles y seguridad. Scrum Master del equipo.</span><span lang="en">Técnico Superior school, Neiva · Practical stage of the SENA program. Built POE: database, backend, roles and security. Team Scrum Master.</span></p></div></li>
       <li class="rv"><span class="when">2022</span><div><h3>TecnoAcademia SENA</h3><p><span lang="es">Ciencia, tecnología e innovación con metodologías experienciales (144 h) y elaboración y construcción de prototipos mecánicos (144 h).</span><span lang="en">Science, technology and innovation through experiential methods (144 h) and mechanical prototype design and construction (144 h).</span></p></div></li>
     </ol>
   </div>
@@ -463,17 +466,20 @@ footer p{margin:4px 0}
     <div class="head rv">
       <span class="n">05 // <span lang="es">cursos</span><span lang="en">courses</span></span>
       <h2><span lang="es">Formación complementaria</span><span lang="en">Additional training</span></h2>
-      <p><span lang="es">Cursos certificados. Los de Coursera se pueden verificar en línea.</span><span lang="en">Certified courses. Coursera certificates can be verified online.</span></p>
+      <p><span lang="es">Cada curso tiene su certificado en PDF; los de Coursera también se verifican en línea. Los del SENA se validan en certificados.sena.edu.co: como el código de verificación incluye mi número de documento, lo comparto a solicitud. En los PDF publicados se ocultaron los números de identificación.</span><span lang="en">Every course links to its PDF certificate; Coursera ones can also be verified online. SENA certificates are validated at certificados.sena.edu.co: the verification code contains my ID number, so I share it on request. ID numbers are redacted in the published PDFs.</span></p>
     </div>
     <div class="courses card rv">
-      <div class="course"><h3><span lang="es">Introducción a la programación en Python I</span><span lang="en">Introduction to Programming in Python I</span></h3><span>PUC Chile · Coursera · <span lang="es">oct</span><span lang="en">Oct</span> 2024</span><a href="https://coursera.org/verify/RDWLHROHSEN9" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div>
-      <div class="course"><h3>Network Security</h3><span>Cisco · Coursera · <span lang="es">sep</span><span lang="en">Sep</span> 2024</span><a href="https://coursera.org/verify/ESP7JBTYPRSC" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div>
-      <div class="course"><h3>Introduction to Data Analytics</h3><span>IBM · Coursera · <span lang="es">oct</span><span lang="en">Oct</span> 2024</span><a href="https://coursera.org/verify/HRABAJBMUOGV" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div>
-      <div class="course"><h3>Excel Basics for Data Analysis</h3><span>IBM · Coursera · <span lang="es">dic</span><span lang="en">Dec</span> 2024</span><a href="https://coursera.org/verify/W20JIG098NGJ" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div>
-      <div class="course"><h3>Developing Interpersonal Skills</h3><span>IBM · Coursera · <span lang="es">sep</span><span lang="en">Sep</span> 2024</span><a href="https://coursera.org/verify/XDZJVU9ONXG7" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div>
-      <div class="course"><h3><span lang="es">Tecnologías de la automatización para la formación en mecatrónica</span><span lang="en">Automation Technologies for Mechatronics Training</span></h3><span>FESTO · <span lang="es">sep</span><span lang="en">Sep</span> 2023 · 40 h</span><span class="na">pdf</span></div>
-      <div class="course"><h3><span lang="es">Elaboración y construcción de prototipos mecánicos</span><span lang="en">Mechanical Prototype Design and Construction</span></h3><span>SENA · 2022 · 144 h</span><span class="na">pdf</span></div>
-      <div class="course"><h3><span lang="es">Ciencia, tecnología e innovación (metodologías experienciales)</span><span lang="en">Science, Technology and Innovation (experiential methods)</span></h3><span>SENA TecnoAcademia · 2022 · 144 h</span><span class="na">pdf</span></div>
+      <div class="course"><h3>Network Security</h3><span>Cisco · Coursera · <span lang="es">sep</span><span lang="en">Sep</span> 2024</span><div class="lk"><a href="certificados/coursera-cisco-network-security.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a><a href="https://coursera.org/verify/ESP7JBTYPRSC" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Redes y seguridad</span><span lang="en">Networks and Security</span></h3><span>SENA · <span lang="es">oct</span><span lang="en">Oct</span> 2024 · 40 h</span><div class="lk"><a href="certificados/sena-redes-y-seguridad.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Controles y seguridad informática</span><span lang="en">IT Security Controls</span></h3><span>SENA · <span lang="es">abr</span><span lang="en">Apr</span> 2024 · 40 h</span><div class="lk"><a href="certificados/sena-controles-y-seguridad-informatica.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Introducción a la programación en Python I: Aprendiendo a programar con Python</span><span lang="en">Introduction to Programming in Python I: Learning to Program with Python</span></h3><span>PUC Chile · Coursera · <span lang="es">oct</span><span lang="en">Oct</span> 2024</span><div class="lk"><a href="certificados/coursera-puc-python-i.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a><a href="https://coursera.org/verify/RDWLHROHSEN9" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div></div>
+      <div class="course"><h3>Introduction to Data Analytics</h3><span>IBM · Coursera · <span lang="es">oct</span><span lang="en">Oct</span> 2024</span><div class="lk"><a href="certificados/coursera-ibm-data-analytics.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a><a href="https://coursera.org/verify/HRABAJBMUOGV" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div></div>
+      <div class="course"><h3>Excel Basics for Data Analysis</h3><span>IBM · Coursera · <span lang="es">dic</span><span lang="en">Dec</span> 2024</span><div class="lk"><a href="certificados/coursera-ibm-excel-data-analysis.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a><a href="https://coursera.org/verify/W20JIG098NGJ" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Transferencia de conocimientos en tecnologías de la automatización para la formación en mecatrónica</span><span lang="en">Knowledge Transfer in Automation Technologies for Mechatronics Training</span></h3><span>FESTO · <span lang="es">sep</span><span lang="en">Sep</span> 2023 · 40 h</span><div class="lk"><a href="certificados/festo-automatizacion-mecatronica.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Elaboración y construcción de prototipos mecánicos</span><span lang="en">Mechanical Prototype Design and Construction</span></h3><span>SENA · <span lang="es">nov</span><span lang="en">Nov</span> 2022 · 144 h</span><div class="lk"><a href="certificados/sena-prototipos-mecanicos.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Reconocimiento de la ciencia, la tecnología y la innovación a partir de metodologías experienciales</span><span lang="en">Science, Technology and Innovation through Experiential Methods</span></h3><span>SENA · <span lang="es">jul</span><span lang="en">Jul</span> 2022 · 144 h</span><div class="lk"><a href="certificados/sena-ciencia-tecnologia-innovacion.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></div></div>
+      <div class="course"><h3><span lang="es">Marketing digital</span><span lang="en">Digital Marketing</span></h3><span>SENA · <span lang="es">sep</span><span lang="en">Sep</span> 2026 · 48 h</span><div class="lk"><a href="certificados/sena-marketing-digital.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a></div></div>
+      <div class="course"><h3>Developing Interpersonal Skills</h3><span>IBM · Coursera · <span lang="es">sep</span><span lang="en">Sep</span> 2024</span><div class="lk"><a href="certificados/coursera-ibm-interpersonal-skills.pdf" target="_blank" rel="noopener"><span lang="es">ver PDF ↗</span><span lang="en">view PDF ↗</span></a><a href="https://coursera.org/verify/XDZJVU9ONXG7" target="_blank" rel="noopener"><span lang="es">verificar ↗</span><span lang="en">verify ↗</span></a></div></div>
     </div>
   </div>
 </section>
@@ -483,7 +489,7 @@ footer p{margin:4px 0}
     <div class="letter card rv">
       <span class="n">[ 06 // <span lang="es">contacto</span><span lang="en">contact</span> ]</span>
       <h2><span lang="es">Conversemos</span><span lang="en">Let's talk</span></h2>
-      <p><span lang="es">Disponible para proyectos freelance de desarrollo web, en remoto y por proyectos.</span><span lang="en">Available for remote, project-based freelance web development.</span></p>
+      <p><span lang="es">Disponible para proyectos freelance de programación web, en remoto y por proyectos.</span><span lang="en">Available for remote, project-based freelance web programming.</span></p>
       <div class="btns">
         <button class="btn solid" id="copyMail" type="button" data-mail="davidplazasmorales@gmail.com">davidplazasmorales@gmail.com</button>
         <a class="btn" href="https://wa.me/573214558862" target="_blank" rel="noopener">WhatsApp</a>
@@ -514,7 +520,7 @@ footer p{margin:4px 0}
   try{var u=getComputedStyle(root).getPropertyValue('--logo').trim().replace(/^url\(['"]?|['"]?\)$/g,'');var l=document.createElement('link');l.rel='icon';l.href=u;document.head.appendChild(l)}catch(e){}
 
   /* idioma */
-  function setLang(x){root.setAttribute('data-lang',x);root.lang=x;store('dp-lang',x);document.title=x==='es'?'David Plazas Morales · Desarrollador backend':'David Plazas Morales · Backend developer'}
+  function setLang(x){root.setAttribute('data-lang',x);root.lang=x;store('dp-lang',x);document.title=x==='es'?'David Plazas Morales · Programador de software':'David Plazas Morales · Software programmer'}
   var sl=store('dp-lang'); setLang(sl||((navigator.language||'es').toLowerCase().indexOf('es')===0?'es':'en'));
   document.getElementById('langBtn').addEventListener('click',function(){setLang(root.getAttribute('data-lang')==='es'?'en':'es');typeRestart()});
 
@@ -525,7 +531,7 @@ footer p{margin:4px 0}
     var n=dark?'light':'dark'; root.setAttribute('data-theme',n); store('dp-theme',n)});
 
   /* rol que se escribe */
-  var roles={es:['Desarrollador backend','Diseño de bases de datos','PHP · MySQL · SQL','Desarrollo asistido por IA'],en:['Backend developer','Database design','PHP · MySQL · SQL','AI-assisted development']};
+  var roles={es:['Programador de software','Backend · PHP · MySQL','Diseño de bases de datos','Programación asistida por IA'],en:['Software programmer','Backend · PHP · MySQL','Database design','AI-assisted programming']};
   var el=document.getElementById('typed'), ri=0, ci=0, del=false, tm;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   function tick(){var L=roles[root.getAttribute('data-lang')]||roles.es, w=L[ri%L.length];
